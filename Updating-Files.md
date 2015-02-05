@@ -1,4 +1,4 @@
-Ifpri IMPACT DATA Wiki
+Ifpri IMPACT Data Wiki
 ======================
 
 ### Notes
