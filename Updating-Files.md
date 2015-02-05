@@ -1,6 +1,3 @@
-Ifpri IMPACT Data Wiki
-======================
-
 ### Notes
 
 All files can be easily edited by using [Prose](http://prose.io/#developmentseed/ifpri-impact-data/)
